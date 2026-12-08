@@ -1,5 +1,5 @@
 // Luna de Miel offline support: the page loads fresh when online and from cache when not.
-const CACHE = "ldm-v2";
+const CACHE = "ldm-v3";
 const CORE = ["./", "./index.html", "./manifest.json", "./icon-192.png", "./icon-512.png"];
 
 self.addEventListener("install", e => {
